@@ -17,5 +17,5 @@ int[] data = new int[] {1, 2, 3};
 
 var longs = await data
   .ToChannelReader()
-  .OfType<long>();
+  .OfType<int, long>();
 ```

@@ -15,7 +15,7 @@ using Amphisbaena.Linq;
 
 int[] data = new int[] {1, 2, 3};
 
-var longs = await data
+var longs = data
   .ToChannelReader()
   .Cast<int, long>();
 ```

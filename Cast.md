@@ -17,5 +17,5 @@ int[] data = new int[] {1, 2, 3};
 
 var longs = await data
   .ToChannelReader()
-  .Cast<long>();
+  .Cast<int, long>();
 ```

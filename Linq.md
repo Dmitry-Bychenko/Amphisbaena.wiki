@@ -2,7 +2,7 @@
 
 Amphisbaena provides several extension methods for `ChannelReader<T>`:
 
-* Linq.Aggregate
+* [Aggregate](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Aggregate)
 * Linq.All
 * Linq.Any
 * Linq.Cast

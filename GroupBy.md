@@ -21,7 +21,8 @@ int[] data = new int[] {1, 2, 3, 5, 6, 7};
 string report = string.Join(System.Environment.NewLine, await data
   .ToChannelReader()
   .GroupBy(item => item % 2)
-  .Select(async (group) => $"{(group.Key == 0 ? "even" : "odd ")} : {await group.Reader.Aggregate((s, a) => s + a)}")
+  .Select(async (group) => 
+            $"{(group.Key == 0 ? "even" : "odd ")} : {await group.Reader.Aggregate((s, a) => s + a)}")
   .WhenAll()
   .ToListAsync());
 ```

@@ -9,6 +9,11 @@ public static ChannelReader<T> Attach<T>(this ChannelReader<T> source,
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
+
 int[] data = Enumerable
   .Range(0, 100)
   .ToArray();

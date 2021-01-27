@@ -6,6 +6,7 @@ Amphisbaena provides several extension methods for `ChannelReader<T>`:
 * [All](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.All)
 * [Any](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Any)
 * [Cast](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Cast)
+* [Concat](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Concat)
 * [Count](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Count)
 * [CountFraction](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.CountFraction)
 * [DefaultIfEmpty](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.DefaultIfEmpty)

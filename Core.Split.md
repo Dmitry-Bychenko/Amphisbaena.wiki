@@ -8,4 +8,9 @@ public static ChannelReader<T>[] Split<T>(this ChannelReader<T> source,
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
+
 ```

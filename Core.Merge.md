@@ -9,4 +9,9 @@ public static ChannelReader<T> Merge<T>(this IEnumerable<ChannelReader<T>> reade
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
+
 ```

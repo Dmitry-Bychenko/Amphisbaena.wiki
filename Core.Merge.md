@@ -4,6 +4,8 @@
 
 ## Declaration (has overloads)
 ```c#
+public static ChannelReader<T> Merge<T>(this IEnumerable<ChannelReader<T>> readers,
+                                             ChannelParallelOptions options)
 ```
 ## Example
 ```c#

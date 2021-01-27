@@ -1,5 +1,5 @@
 # ForAll
-
+Perform `action` for all items within `ChannelReader`
 
 ## Declaration (has overloads)
 ```c#
@@ -13,5 +13,8 @@ using Amphisbaena;
 using Amphisbaena.Linq;
 
 ...
+int[] data = new int[] {1, 2, 4, 5, 9};
 
+await data
+  .ForAll(item => Console.WriteLine($"{item}"));
 ```

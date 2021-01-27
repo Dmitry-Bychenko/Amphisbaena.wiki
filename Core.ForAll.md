@@ -9,4 +9,9 @@ public static async Task ForAll<T>(this ChannelReader<T> reader,
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
+
 ```

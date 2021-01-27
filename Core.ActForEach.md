@@ -13,6 +13,7 @@ using Amphisbaena;
 using Amphisbaena.Linq;
 
 ...
+
 int[] data = new int[] {1, 2, 3, -1, 4, 5};
 
 int sum = data

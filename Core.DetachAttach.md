@@ -1,13 +1,13 @@
 # DetachAttach
 Being similar to Select, ForEach executes action for each item in reader using parallel options. Note, that order of execution is not guaranteed.
 
-# Declaration (has overloads)
+## Declaration (has overloads)
 ```c#
 public static ChannelReader<T> ForEach<S, T>(this ChannelReader<S> reader,
                                                   Func<S, T> action,
                                                   ChannelParallelOptions options)
 ```
-# Example
+## Example
 ```c#
 using Amphisbaena;
 using Amphisbaena.Linq;

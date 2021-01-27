@@ -1,14 +1,14 @@
 # Detach
 Detaches some items which meet `conditon` into separate `ChannelReader`. 
 
-# Declaration (has overloads)
+## Declaration (has overloads)
 ```c#
 public static ChannelReader<T> Detach<T>(this ChannelReader<T> reader,
                                           out ChannelReader<T> detached,
                                               Func<T, bool> condition,
                                               ChannelParallelOptions options)
 ```
-# Example
+## Example
 ```c#
 int[] data = Enumerable
   .Range(0, 1000)

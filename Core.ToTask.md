@@ -19,6 +19,5 @@ await data
   .ToChannelReader()
   .ActForEach((item, index) => Console.WriteLine($"Negative value {item} at {index}"),
               (item, index) => item < 0)
-  .ToTask(); 
-    
+  .ToTask();    
 ```

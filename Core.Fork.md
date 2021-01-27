@@ -10,4 +10,9 @@ ublic static ChannelReader<T>[] Fork<T>(this ChannelReader<T> reader,
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
+
 ```

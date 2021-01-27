@@ -9,6 +9,10 @@ public static ChannelReader<T> ActForEach<T>(this ChannelReader<T> reader,
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
 int[] data = new int[] {1, 2, 3, -1, 4, 5};
 
 int sum = data

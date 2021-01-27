@@ -2,6 +2,7 @@
 
 Special extensions methods over `ChannelReader` for *asynchronous* and *parallel* behaviour: 
 
+* [ActForEach](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.ActForEach)
 * [Attach](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.Attach)
 * [Detach](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.Detach)
 * [DetachAttach](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.DetachAttach)

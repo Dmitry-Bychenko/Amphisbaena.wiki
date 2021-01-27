@@ -10,6 +10,11 @@ public static ChannelReader<T> Detach<T>(this ChannelReader<T> reader,
 ```
 ## Example
 ```c#
+using Amphisbaena;
+using Amphisbaena.Linq;
+
+...
+
 int[] data = Enumerable
   .Range(0, 1000)
   .ToArray();

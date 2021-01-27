@@ -1,13 +1,13 @@
 # Foreach
 Being similar to [Select](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Select), `ForEach` executes `action` for each item in `reader` using parallel options. Note, that order of execution is *not guaranteed*. 
 
-#Declaration (has overloads)
+## Declaration (has overloads)
 ```c#
 public static ChannelReader<T> ForEach<S, T>(this ChannelReader<S> reader,
                                                   Func<S, T> action,
                                                   ChannelParallelOptions options)
 ```
-#Example
+## Example
 ```c#
 int[] data = Enumerable
   .Range(0, 1000)

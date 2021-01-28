@@ -10,5 +10,7 @@ Special extensions methods over `ChannelReader` for *asynchronous* and *parallel
 * [ForEach](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.ForEach)
 * [Fork](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.Fork)
 * [Merge](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.Merge)
+* [Split](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.Split)
+* [Spread](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.Spread)
 * [ToTask](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.ToTask)
 * [WhenAll](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Core.WhenAll)

@@ -14,4 +14,19 @@ using Amphisbaena.Linq;
 
 ...
 
+int[] data = Enumerable
+  .Range(1, 120)
+  .ToArray();
+            
+var channels = data
+  .ToChannelReader()
+  .Split(new ChannelParallelOptions());
+
+var next = channels
+  .Select(channel => channel.Select(item => LongRunFunction(item)))
+  .ToArray();
+
+int result = await next
+  .Merge()
+  .Aggregate((s, a) => s + a);
 ```

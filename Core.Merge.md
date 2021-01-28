@@ -1,6 +1,6 @@
 # Merge
 
-
+Merges several readers into one.
 
 ## Declaration (has overloads)
 ```c#

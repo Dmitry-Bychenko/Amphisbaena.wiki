@@ -1,4 +1,4 @@
-# Extremums
+# Extremum
 Extremal values within `ChannelReader` items.
 
 ## Declaration (has overloads)

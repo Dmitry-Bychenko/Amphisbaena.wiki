@@ -14,6 +14,7 @@ Amphisbaena provides several extension methods for `ChannelReader<T>`:
 * [ElementAt](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.ElementAt)
 * [ElementAtOrDefault](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.ElementAtOrDefault)
 * [First](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.First)
+* [Extremum](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.Extremum)
 * [FirstOrDefault](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.FirstOrDefault)
 * [GroupBy](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.GroupBy)
 * [GroupByAdjacent](https://github.com/Dmitry-Bychenko/Amphisbaena/wiki/Linq.GroupByAdjacent)
